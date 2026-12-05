@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#A8E4FF">
+  <meta name="description" content="میمون بازیگوش - بازی آموزشی پیش‌دبستانی فارسی">
+  <title>میمون بازیگوش</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+
+    <!-- پس‌زمینه جنگل -->
+    <div id="bg" aria-hidden="true">
+      <div class="bg-sky"></div>
+      <div class="bg-sun"></div>
+      <div class="bg-cloud bg-cloud-1"></div>
+      <div class="bg-cloud bg-cloud-2"></div>
+      <div class="bg-cloud bg-cloud-3"></div>
+      <div class="bg-hill bg-hill-1"></div>
+      <div class="bg-hill bg-hill-2"></div>
+      <div class="bg-leaf bg-leaf-1"></div>
+      <div class="bg-leaf bg-leaf-2"></div>
+      <div class="bg-leaf bg-leaf-3"></div>
+    </div>
+
+    <!-- صفحه خانه -->
+    <section id="screen-home" class="screen"></section>
+
+    <!-- صفحه بازی -->
+    <section id="screen-game" class="screen">
+      <header class="game-top">
+        <button id="btn-back" class="round-btn" type="button" aria-label="برگشت"></button>
+        <div class="game-title-wrap">
+          <h2 id="game-title"></h2>
+          <span id="game-round-chip" class="round-chip"></span>
+        </div>
+        <div id="progress-dots" class="progress-dots"></div>
+        <button id="btn-mute" class="round-btn" type="button" aria-label="صدا"></button>
+      </header>
+      <div id="game-host" class="game-host"></div>
+      <div class="game-monkey-area" id="monkey-area"></div>
+      <div id="speech-bubble" class="speech-bubble"></div>
+    </section>
+
+    <!-- آلبوم برچسب‌ها -->
+    <section id="screen-stickers" class="screen"></section>
+
+    <!-- تنظیمات والدین -->
+    <section id="screen-settings" class="screen"></section>
+
+    <!-- لایه جشن پاداش -->
+    <div id="reward-overlay"></div>
+
+    <!-- لایه کنفتی و جرقه -->
+    <div id="confetti-layer"></div>
+
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
