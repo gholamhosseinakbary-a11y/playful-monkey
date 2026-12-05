@@ -1,0 +1,38 @@
+{
+  "name": "playful-monkey",
+  "version": "1.0.0",
+  "description": "Playful Monkey - Persian preschool learning game (HTML5 + Capacitor Android) | بازی آموزشی پیش‌دبستانی میمون بازیگوش",
+  "author": "Playful Monkey Contributors",
+  "license": "MIT",
+  "private": false,
+  "keywords": [
+    "android",
+    "capacitor",
+    "kids-game",
+    "educational",
+    "preschool",
+    "persian",
+    "html5-game"
+  ],
+  "scripts": {
+    "start": "python3 -m http.server 3000 --directory www --bind 0.0.0.0",
+    "serve": "npx serve www -l 3000",
+    "cap:add": "cap add android",
+    "cap:sync": "cap sync android",
+    "cap:open": "cap open android",
+    "apk:debug": "cd android && ./gradlew assembleDebug",
+    "apk:release": "cd android && ./gradlew assembleRelease",
+    "icons": "capacitor-assets generate --android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^7.4.3"
+  },
+  "allowScripts": {
+    "sharp@0.32.6": true
+  }
+}

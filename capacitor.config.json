@@ -1,0 +1,13 @@
+{
+  "appId": "com.playfulmonkey.game",
+  "appName": "میمون بازیگوش",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
